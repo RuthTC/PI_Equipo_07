@@ -7,7 +7,7 @@
 | Campo | Información |
 | :--- | :--- |
 | **Curso** | Proyecto Integrador 2026-II |
-| **Integrantes** | Jhunior Moieses Aliaga Cueva; Leonela Angela Aldana Porras; Juan Carlo Ancco Quispe; Alex Jhosep Ccoyllo Sotelo; Ruth Carina Turpo Cayo |
+| **Integrantes** | Junior Moises Aliaga Cueva; Leonela Angela Aldana Porras; Juan Carlo Ancco Quispe; Alex Jhosep Ccoyllo Sotelo; Ruth Carina Turpo Cayo |
 | **Ingenieros** | Umbert Lewis De La Cruz, María Rejas, Harry Rivera y Renzo Chan |
 | **Fecha de actualización** | 24/11/2026 |
 | **Institución** | Universidad Peruana Cayetano Heredia |
