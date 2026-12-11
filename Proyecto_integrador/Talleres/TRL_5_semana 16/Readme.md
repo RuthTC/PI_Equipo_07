@@ -128,8 +128,8 @@ La pantalla muestra temperatura de 27,6 °C, humedad I1 de 58,2 % y humedad I2 d
 
 **5.4. Configuración interior y drenaje**
 
-**![][image5]**  
-**Figura 5\. Cámara abierta: eje, paletas y perforaciones inferiores. Fuente: fotografías del equipo.**
+<img width="1062" height="793" alt="Cámara abierta eje, paletas y perforaciones inferiores" src="https://github.com/user-attachments/assets/0ded7c92-ddb5-4b91-85ff-8f5a702d2e59" />
+
 
 Se observa el eje horizontal con paletas y las perforaciones del fondo de la cámara, sin residuos en su interior. El eje está asociado a la manivela para mezclado manual y las perforaciones permiten conducir el líquido hacia la bandeja inferior. Esta vista complementa las imágenes exteriores al mostrar la disposición interna. No acredita todavía el mezclado con carga ni el caudal o la ausencia de fugas del drenaje.
 
