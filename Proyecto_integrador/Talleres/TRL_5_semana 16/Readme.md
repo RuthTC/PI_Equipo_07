@@ -137,7 +137,7 @@ Balance de las imágenes: las figuras 1 a 3 muestran el montaje y la consulta en
 
 **5.5.Video del funcionamineto de la compostera conjunto con el aplicativo**: Se muestra el funcionamineto de los sensores (temperatura, humedad, gases y líquidos) como tambien los ventiladore, y los datos se muestran en la pantalla OLED y el estado del compos.
 
-[Ver el video del funcionamiento del prototipo](https://github.com/RuthTC/PI_Equipo_07/blob/main/Proyecto_integrador/Entregables/compostech/video%20del%20funcionamiento%20del%20prototitpo.mp4)
+[[Ver el video del funcionamiento del prototipo](https://github.com/RuthTC/PI_Equipo_07/blob/main/Proyecto_integrador/Entregables/compostech/video%20del%20funcionamiento%20del%20prototitpo.mp4)](https://github.com/RuthTC/PI_Equipo_07/tree/main/Proyecto_integrador/Entregables/compostech)
 
 **6\. Paquete tecnológico: contenido y organización**
 
