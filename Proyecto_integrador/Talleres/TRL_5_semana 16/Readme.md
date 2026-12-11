@@ -99,27 +99,23 @@ Los criterios siguientes describen qué se debe demostrar. Deben fijarse las tol
 
 **5.1. Integración del prototipo y visualización**
 
-**![][image1]**  
-**Figura 1\. Montaje integrado y aplicativo abierto. Fuente: fotografías del equipo.**
+<img width="1242" height="927" alt="Montaje integrado y aplicativo abierto" src="https://github.com/user-attachments/assets/1ec2da53-0795-4dc3-8a59-1d083ef0834b" />
 
 Se observa la cámara cerrada, el ventilador frontal, la caja de control con OLED, la manivela lateral, la bandeja inferior y la alimentación mediante powerbank. En la computadora aparece el aplicativo en un emulador Android. La imagen permite reconocer la integración física y las interfaces disponibles; no permite medir por sí sola la autonomía ni comprobar el giro de los ventiladores.
 
 **5.2. Comparación de las imágenes del aplicativo**
 
-**![][image2]**  
-**Figura 2\. Primera vista adicional del aplicativo junto al prototipo. Fuente: fotografías del equipo.**
+<img width="1186" height="897" alt="Primera vista adicional del aplicativo junto al prototipo" src="https://github.com/user-attachments/assets/b2f90605-7b14-4a68-b540-c05569a62d8d" />
 
 Se observa el panel del aplicativo con los campos de temperatura y humedad, junto al mismo equipo ensamblado. Esta vista aporta un registro adicional de la consulta de resultados. La resolución de los números y la ausencia de una marca de adquisición impiden utilizarla como una lectura de referencia para calcular el error del sensor.
 
-![][image3]  
-**Figura 3\. Segunda vista adicional del aplicativo y del montaje. Fuente: fotografías del equipo.**
+<img width="1056" height="796" alt="Segunda vista adicional del aplicativo y del montaje" src="https://github.com/user-attachments/assets/16e694ee-267f-449e-8e39-3610a3641fa8" />
 
 Se aprecia nuevamente el panel de datos y el estado del sistema. Al compararla con la figura 2, se mantiene la organización de los indicadores y el montaje. Para afirmar cuánto cambió cada variable se necesitan capturas legibles con fecha y hora y el registro exportado; estas fotografías no demuestran por sí solas una tendencia del compostaje ni una mejora de precisión.
 
 **5.3. Lecturas locales y comparación de canales**
 
-**![][image4]**  
-**Figura 4\. Lecturas y estados de la OLED; fotografía girada para lectura. Fuente: fotografías del equipo.**
+<img width="1145" height="847" alt="Lecturas y estados de la OLED" src="https://github.com/user-attachments/assets/431abb95-16b7-4401-8f65-1e2a8ba28810" />
 
 La pantalla muestra temperatura de 27,6 °C, humedad I1 de 58,2 % y humedad I2 de 56,1 %, junto con NH3: 15 ppm, P45: VACIO y V: APAGADO. También presenta la etiqueta MESOFILICA. Se confirma que el sistema muestra valores y estados en una misma interfaz. La etiqueta de fase es una clasificación del programa y el valor de gases requiere respaldo de calibración para interpretarse como concentración.
 
