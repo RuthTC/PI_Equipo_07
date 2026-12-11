@@ -135,6 +135,11 @@ Se observa el eje horizontal con paletas y las perforaciones del fondo de la cá
 
 Balance de las imágenes: las figuras 1 a 3 muestran el montaje y la consulta en el aplicativo; la figura 4 permite transcribir lecturas locales; la figura 5 muestra la configuración mecánica interna. La comparación diferencia construcción, visualización y respuesta medida. Para completar la validación de alta fidelidad se requieren registros con carga, condiciones de ensayo y resultados repetidos.
 
+**5.5.Video del funcionamineto de la compostera conjunto con el aplicativo**: Se muestra el funcionamineto de los sensores (temperatura, humedad, gases y líquidos) como tambien los ventiladore, y los datos se muestran en la pantalla OLED y el estado del compos.
+
+<video src="https://github.com/RuthTC/PI_Equipo_07/blob/main/Proyecto_integrador/Entregables/compostech/video%20del%20funcionamiento%20del%20prototitpo.mp4" controls="controls" style="max-width: 730px;">
+</video>
+
 **6\. Paquete tecnológico: contenido y organización**
 
 De acuerdo con las diapositivas 9 a 13 del curso, el paquete tecnológico reúne los conocimientos y documentos necesarios para producir, operar y mantener la tecnología. Para COMPOSTEC se organiza el siguiente conjunto documental; las secciones 7 a 9 desarrollan sus contenidos básicos.
@@ -249,3 +254,5 @@ Estado del expediente: no se acreditan certificaciones, autorizaciones comercial
 2\. El desarrollo del TRL 5 se organiza según los cinco indicadores del curso, incorporando las pruebas de características esperadas y el paquete tecnológico que permite orientar su reproducción y uso.
 
 3\. La validación de alta fidelidad debe completarse con ensayos registrados del conjunto con residuos y condiciones representativas. Los datos simulados, las etiquetas de fase y los modelos entrenados con fuentes externas no se consideran resultados de esa validación.
+
+
